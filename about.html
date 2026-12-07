@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Qiang (Steven) Wu</title>
+    <style>
+
+        /* Full-page photograph background */
+        html { min-height: 100%; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            color: #252525;
+            background-color: #77796b;
+            background-image: url("Independent_Thought.jpeg");
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        /* Light, slightly transparent reading surface keeps the long bio legible. */
+        .page-surface {
+            max-width: 1120px;
+            margin: 32px auto 48px;
+            padding: 24px 36px 36px;
+            background: rgba(255, 255, 255, 0.90);
+            border: 1px solid rgba(255, 255, 255, 0.72);
+            border-radius: 12px;
+            box-shadow: 0 10px 36px rgba(0, 0, 0, 0.22);
+        }
+
+        @media (max-width: 760px) {
+            body { background-attachment: scroll; }
+            .page-surface {
+                margin: 12px;
+                padding: 18px;
+            }
+        }
+
+        /* Navigation bar styles */
+        .navbar {
+            background-color: #333;
+            overflow: hidden;
+            display: flex;
+            justify-content: flex-start;
+            padding: 10px;
+        }
+
+        .navbar a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .navbar a:hover {
+            background-color: #575757;
+            color: white;
+        }
+
+
+        .navbar { flex-wrap: wrap; }
+        .navbar a[aria-current="page"] { background: #575757; }
+        .page-surface { line-height: 1.65; }
+        h1 { font-size: 2.1rem; line-height: 1.2; margin: 12px 0 8px; }
+        .subtitle { color: #1a4f8b; font-size: 1.13rem; font-weight: 600; margin: 0 0 20px; }
+        .intro { max-width: 920px; margin: 0 0 28px; }
+        .page-surface a { color: #1a4f8b; text-underline-offset: 3px; }
+        .identity-graphic { margin: 32px 0; }
+        .identity-graphic h2 { margin: 0; font-size: 1.38rem; text-align: center; }
+        .graphic-caption { margin: 5px 0 0; color: #555; text-align: center; font-size: .98rem; }
+        .connector { display: block; width: 100%; height: 44px; }
+        .identity-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+        .identity-card { --accent: #1a4f8b; --tint: #edf3fa; background: #fff; border: 1px solid #dce1e6; border-top: 4px solid var(--accent); border-radius: 9px; padding: 20px 18px; display: flex; flex-direction: column; min-width: 0; }
+        .identity-card.practitioner { --accent: #805d32; --tint: #f8f2e9; }
+        .identity-card.educator { --accent: #376b59; --tint: #edf5f0; }
+        .role-symbol { display: grid; place-items: center; border-radius: 50%; width: 48px; height: 48px; color: var(--accent); background: var(--tint); margin-bottom: 12px; }
+        .role-symbol svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+        .identity-card h3 { color: var(--accent); font-size: 1.52rem; margin: 0; line-height: 1.25; }
+        .role-tagline { font-size: .95rem; color: #50565d; margin: 6px 0 16px; min-height: 3em; }
+        .detail { border-top: 1px solid #e4e7eb; padding: 15px 0 12px; }
+        .detail h4 { font-size: 1rem; margin: 0 0 5px; line-height: 1.35; }
+        .detail p, .detail ul { margin: 0; font-size: .96rem; }
+        .detail ul { padding-left: 18px; }
+        .detail li + li { margin-top: 5px; }
+        .role-links { margin: auto 0 0; padding-top: 15px; font-weight: 600; font-size: .94rem; }
+        .connections { margin: 32px 0 0; border-top: 1px solid #d5dbe2; padding-top: 23px; }
+        .connections h2 { font-size: 1.35rem; margin: 0 0 8px; }
+        .connection-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin-top: 18px; }
+        .connection { background: #f4f7fb; border-radius: 7px; padding: 15px 16px; border: 1px solid #dce3eb; }
+        .connection h3 { font-size: 1rem; margin: 0 0 5px; }
+        .connection p { font-size: .95rem; margin: 0; }
+        .closing { margin: 22px 0 0; }
+        @media (max-width: 900px) {
+            .identity-grid, .connection-grid { grid-template-columns: 1fr; }
+            .connector { display: none; }
+            .graphic-caption { margin-bottom: 20px; }
+            .role-tagline { min-height: 0; }
+        }
+        @media (max-width: 760px) { h1 { font-size: 1.75rem; } .navbar a { padding: 10px 12px; } }
+    </style>
+</head>
+<body>
+    <div class="navbar" role="navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="research.html">Research</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="recognition.html">Recognition</a>
+        <a href="journey.html">Journey</a>
+        <a href="forum.html">Speaker Series</a>
+        <a href="journal.html">Journal</a>
+        <a href="assets/cv/Qiang_Steven_Wu_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+    </div>
+    <main class="page-surface">
+        <h1>About Me</h1>
+        <p class="subtitle">Scholar · Practitioner · Educator</p>
+        <p class="intro">My professional identity brings together empirical political science, firsthand experience in government, and a commitment to education. Across these three roles, I seek to connect rigorous research with real-world policy questions and to bring both into the classroom.</p>
+        <section class="identity-graphic" aria-labelledby="identity-heading">
+            <h2 id="identity-heading">Bridging Research, Policy, and Teaching</h2>
+            <p class="graphic-caption">Three complementary dimensions of my academic and professional work</p>
+            <svg class="connector" viewBox="0 0 900 44" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M450 4 V18 M150 40 V18 H750 V40 M450 18 V40" fill="none" stroke="#a1abb6" stroke-width="1.5" vector-effect="non-scaling-stroke"/><circle cx="450" cy="18" r="3" fill="#6b7b8b"/></svg>
+            <div class="identity-grid">
+                <article class="identity-card practitioner">
+                    <div class="role-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18M4 10h16M2 8l10-5 10 5H2M6 10v8m6-8v8m6-8v8M4 18h16"/></svg></div>
+                    <h3>Practitioner</h3>
+                    <p class="role-tagline">Government experience, policy engagement, and academic communication</p>
+                    <div class="detail">
+                        <h4>Government and Public Policy Experience</h4>
+                        <p>Eight years at the Foreign Affairs Committee of China’s National People’s Congress, supporting legislative diplomacy and treaty-related affairs. This experience informs my understanding of policymaking, legislative institutions, and governance.</p>
+                    </div>
+                    <div class="detail">
+                        <h4>Bridging Academia and Policy</h4>
+                        <ul><li>Carnegie-supported <a href="https://kissinger.sais.jhu.edu/programs-and-projects/ipscon/" target="_blank" rel="noopener noreferrer">International Policy Scholars Consortium and Network</a> (IPSCON)</li><li>Cato Institute — Junior Scholars Symposium</li><li>Bretton Woods Committee — Henry Owen Memorial Award and essay on multilateralism</li></ul>
+                    </div>
+                    <div class="detail">
+                        <h4>Academic Communication and Convening</h4>
+                        <ul><li>Organized and presented on the 2026 APSA panel “<a href="https://convention2.allacademic.com/one/apsa/apsa26/index.php?cmd=Online+Program+View+Session&amp;selected_session_id=2332064" target="_blank" rel="noopener noreferrer">Economic Statecraft and Strategic Alignment in Great Power Competition</a>”</li><li><a href="forum.html">Speaker Series on the United States, China, and the World Order</a></li></ul>
+                    </div>
+                    <p class="role-links"><a href="journey.html">Professional journey</a> · <a href="forum.html">Speaker Series</a></p>
+                </article>
+                <article class="identity-card scholar">
+                    <div class="role-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 19V5a2 2 0 0 1 2-2h6v16H5a2 2 0 0 0-2 2M21 19V5a2 2 0 0 0-2-2h-6v16h6a2 2 0 0 1 2 2M3 21h18"/></svg></div>
+                    <h3>Scholar</h3>
+                    <p class="role-tagline">International academic connections, interdisciplinary inquiry, and empirical research</p>
+                    <div class="detail">
+                        <h4>Domestic and International Academic Network</h4>
+                        <ul>
+                            <li>Peking University — School of Government and School of International Studies</li>
+                            <li>Kyoto University — Graduate School of Economics</li>
+                            <li>Johns Hopkins University — School of Advanced International Studies (SAIS)</li>
+                            <li>Texas A&amp;M University — Department of Political Science</li>
+                            <li>University at Albany, SUNY — Department of Political Science (Currently teaching)</li>
+                        </ul>
+                    </div>
+                    <div class="detail">
+                        <h4>Interdisciplinary Academic Background</h4>
+                        <p>Political science, international relations, and economics, complemented by quantitative social science methods and policy analysis.</p>
+                    </div>
+                    <div class="detail">
+                        <h4>Research Agenda</h4>
+                        <p>International political economy, political institutions, and international security, with a focus on how China's rise shapes the world and how the world shapes China in return.</p>
+                    </div>
+                    <div class="detail">
+                        <h4>External Research Support</h4>
+                        <ul><li>Three consecutive <a href="https://theihs.org/hsf" target="_blank" rel="noopener noreferrer">Institute for Humane Studies fellowships</a> ($20,000)</li><li><a href="https://www.linkedin.com/posts/peter-harris-a773772a2_foreign-policy-impact-summer-institute-2025-ugcPost-7236796426972708866-Ii31/" target="_blank" rel="noopener noreferrer">Foreign Policy Impact Summer Institute</a> (FPISI), Colorado State University ($3,000)</li></ul>
+                    </div>
+                    <p class="role-links"><a href="research.html">Research</a> · <a href="recognition.html">Recognition</a></p>
+                </article>
+                <article class="identity-card educator">
+                    <div class="role-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9Zm4 2v6c3 3 9 3 12 0v-6M22 9v7"/></svg></div>
+                    <h3>Educator</h3>
+                    <p class="role-tagline">Research-informed teaching, student mentorship, and experiential learning</p>
+                    <div class="detail">
+                        <h4>Undergraduate and Graduate Teaching</h4>
+                        <p>My teaching spans international relations, comparative politics, and quantitative research methods.</p>
+                    </div>
+                    <div class="detail">
+                        <h4>Undergraduate Research and Data Collection</h4>
+                        <p>My approach to research mentorship draws on original research projects, including my Forum on China–Africa Cooperation (FOCAC) leadership attendance dataset, to guide students in data collection, coding, and empirical inquiry.</p>
+                    </div>
+                    <div class="detail">
+                        <h4>Simulation-Based and Applied Learning</h4>
+                        <p>I incorporate simulations and group work into teaching to help students connect theoretical concepts with real-world examples and policy discussions.</p>
+                    </div>
+                    <div class="detail">
+                        <h4>Student Scholarship and Intellectual Engagement</h4>
+                        <p><a href="journal.html">Undergraduate Research Journal on the United States, China, and the World Order</a> — an initiative connecting student research with broader academic discussion.</p>
+                    </div>
+                    <p class="role-links"><a href="teaching.html">Teaching</a> · <a href="journal.html">Undergraduate Research Journal</a></p>
+                </article>
+            </div>
+        </section>
+        <section class="connections" aria-labelledby="connections-heading">
+            <h2 id="connections-heading">How the Three Roles Connect</h2>
+            <div class="connection-grid">
+                <article class="connection"><h3>Scholar + Practitioner</h3><p>Policy experience informs my research questions, while economic training and empirical methods provide tools for public policy analysis.</p></article>
+                <article class="connection"><h3>Scholar + Educator</h3><p>Original datasets and research methods create opportunities for students to learn how political knowledge is produced and evaluated. Drawing on my own experience securing research funding, I also aim to help students identify funding opportunities and prepare competitive applications.</p></article>
+                <article class="connection"><h3>Practitioner + Educator</h3><p>Policy experience, simulations, and academic exchanges help connect classroom learning with the practical challenges of international affairs.</p></article>
+            </div>
+            <p class="closing">For additional details, explore my <a href="journey.html">academic and professional journey</a> or <a href="assets/cv/Qiang_Steven_Wu_CV.pdf" target="_blank" rel="noopener noreferrer">curriculum vitae</a>.</p>
+        </section>
+    </main>
+</body>
+</html>
