@@ -226,6 +226,70 @@
                 font-size: 0.92rem;
             }
         }
+
+        /* Full-page photograph background */
+        html { min-height: 100%; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            color: #252525;
+            background-color: #77796b;
+            background-image: url("Independent_Thought.jpeg");
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        /* Light, slightly transparent reading surface keeps the long bio legible. */
+        .page-surface {
+            max-width: 900px;
+            margin: 32px auto 48px;
+            padding: 24px 36px 36px;
+            background: rgba(255, 255, 255, 0.90);
+            border: 1px solid rgba(255, 255, 255, 0.72);
+            border-radius: 12px;
+            box-shadow: 0 10px 36px rgba(0, 0, 0, 0.22);
+        }
+
+        @media (max-width: 760px) {
+            body { background-attachment: scroll; }
+            .page-surface {
+                margin: 12px;
+                padding: 18px;
+            }
+        }
+
+        /* Match the site-wide framing without changing page-specific content. */
+        body { max-width: none; padding: 0; }
+        .navbar {
+            background-color: #333;
+            display: flex;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            gap: 0;
+            margin: 0;
+            padding: 10px;
+        }
+        .navbar a, .navbar .nav-link {
+            margin: 0;
+            padding: 14px 20px;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            background: transparent;
+            border-radius: 0;
+            font-size: inherit;
+        }
+        .navbar a:hover, .navbar a[aria-current="page"] {
+            background-color: #575757;
+            color: white;
+            text-decoration: none;
+        }
+        @media (min-width: 761px) and (max-width: 1020px) {
+            .page-surface { margin-left: 24px; margin-right: 24px; }
+        }
     </style>
 </head>
 
@@ -247,7 +311,7 @@
            rel="noopener noreferrer">CV</a>
     </nav>
 
-    <main>
+    <main class="page-surface">
         <h1>Teaching</h1>
 
         <!-- Navigation within the Teaching page -->
@@ -278,6 +342,16 @@
 
                     <span class="course-details">
                         Graduate course, University at Albany, SUNY, Spring 2027 (scheduled)
+                    </span>
+                </p>
+
+                <p>
+                    <span class="course-title">
+                        RPOS 360: Violent Political Conflict
+                    </span><br>
+
+                    <span class="course-details">
+                        Undergraduate course, University at Albany, SUNY, Spring 2027 (scheduled)
                     </span>
                 </p>
 
