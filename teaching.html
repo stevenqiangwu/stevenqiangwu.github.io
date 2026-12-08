@@ -75,28 +75,72 @@
             background-color: #555;
         }
 
-        /* Links to the two sections of this page */
+        /* Prominent navigation for the three major Teaching sections */
         .section-navigation {
-            display: flex;
-            flex-wrap: wrap;
+            display: grid;
+            grid-template-columns: 1fr 1.45fr 1fr;
             gap: 12px;
-            margin: 20px 0 30px 0;
+            margin: 24px 0 38px;
         }
 
         .section-link {
-            display: inline-block;
-            padding: 8px 14px;
-            color: #333;
-            background-color: #f1f1f1;
-            border: 1px solid #ccc;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 4px;
+            padding: 15px 17px;
+            color: #fff;
+            background-color: #24445f;
+            border: 1px solid #24445f;
             border-radius: 5px;
             text-decoration: none;
+            font-size: 1.05rem;
             font-weight: bold;
+            line-height: 1.4;
         }
 
-        .section-link:hover {
-            color: #222;
-            background-color: #e3e3e3;
+        .section-link:hover, .section-link:focus-visible {
+            color: #fff;
+            background-color: #17334c;
+            text-decoration: underline;
+        }
+
+        .section-link .section-number {
+            color: #e0e9f1;
+            font-size: 0.76rem;
+            letter-spacing: 0.1em;
+            font-weight: normal;
+        }
+
+        main > section {
+            scroll-margin-top: 20px;
+        }
+
+        main > section > h2 {
+            color: #24445f;
+            background: #edf2f6;
+            border-bottom: none;
+            border-left: 5px solid #24445f;
+            border-radius: 0 4px 4px 0;
+            padding: 13px 17px;
+            margin-top: 48px;
+            margin-bottom: 24px;
+            font-size: 1.6rem;
+            line-height: 1.35;
+        }
+
+        main > section > h2 .section-number {
+            color: #4b6378;
+            font-size: 0.85rem;
+            margin-right: 10px;
+            vertical-align: 0.15em;
+            font-weight: normal;
+        }
+
+        @media (max-width: 650px) {
+            .section-navigation { grid-template-columns: 1fr; gap: 8px; }
+            .section-link { flex-direction: row; justify-content: flex-start; align-items: center; gap: 12px; padding: 12px 15px; }
+            main > section > h2 { font-size: 1.35rem; padding: 12px 14px; }
         }
 
         /* Teaching experience entries */
@@ -226,70 +270,65 @@
                 font-size: 0.92rem;
             }
         }
-
-        /* Full-page photograph background */
-        html { min-height: 100%; }
-
-        body {
-            margin: 0;
-            min-height: 100vh;
-            color: #252525;
-            background-color: #77796b;
-            background-image: url("Independent_Thought.jpeg");
-            background-position: center center;
-            background-repeat: no-repeat;
-            background-size: cover;
-            background-attachment: fixed;
+        /* Research conference: selected teaching examples */
+        .research-examples {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+            margin: 20px 0 24px;
         }
 
-        /* Light, slightly transparent reading surface keeps the long bio legible. */
-        .page-surface {
-            max-width: 900px;
-            margin: 32px auto 48px;
-            padding: 24px 36px 36px;
-            background: rgba(255, 255, 255, 0.90);
-            border: 1px solid rgba(255, 255, 255, 0.72);
-            border-radius: 12px;
-            box-shadow: 0 10px 36px rgba(0, 0, 0, 0.22);
+        .research-example {
+            border: 1px solid #ddd;
+            border-top: 3px solid #555;
+            border-radius: 5px;
+            padding: 18px 20px;
+            background-color: #fafafa;
         }
 
-        @media (max-width: 760px) {
-            body { background-attachment: scroll; }
-            .page-surface {
-                margin: 12px;
-                padding: 18px;
+        .research-example h4 {
+            color: #333;
+            font-size: 1.06rem;
+            margin: 0 0 6px;
+        }
+
+        .research-example .example-topic {
+            color: #666;
+            font-size: 0.9rem;
+            margin: 0 0 13px;
+        }
+
+        .research-example p {
+            margin: 0 0 11px;
+        }
+
+        .research-example p:last-child {
+            margin-bottom: 0;
+        }
+
+        .research-process {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px 10px;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+            padding: 13px 0;
+            margin: 20px 0 26px;
+            font-size: 0.92rem;
+            color: #555;
+        }
+
+        .research-process span {
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .research-examples {
+                grid-template-columns: 1fr;
             }
         }
 
-        /* Match the site-wide framing without changing page-specific content. */
-        body { max-width: none; padding: 0; }
-        .navbar {
-            background-color: #333;
-            display: flex;
-            justify-content: flex-start;
-            flex-wrap: wrap;
-            gap: 0;
-            margin: 0;
-            padding: 10px;
-        }
-        .navbar a, .navbar .nav-link {
-            margin: 0;
-            padding: 14px 20px;
-            color: white;
-            text-decoration: none;
-            text-align: center;
-            background: transparent;
-            border-radius: 0;
-            font-size: inherit;
-        }
-        .navbar a:hover, .navbar a[aria-current="page"] {
-            background-color: #575757;
-            color: white;
-            text-decoration: none;
-        }
-        @media (min-width: 761px) and (max-width: 1020px) {
-            .page-surface { margin-left: 24px; margin-right: 24px; }
-        }
     </style>
 </head>
 
@@ -298,10 +337,8 @@
     <!-- Main website navigation -->
     <nav class="navbar" aria-label="Main navigation">
         <a href="index.html" class="nav-link">Home</a>
-        <a href="about.html" class="nav-link">About</a>
         <a href="research.html" class="nav-link">Research</a>
         <a href="teaching.html" class="nav-link">Teaching</a>
-        <a href="recognition.html" class="nav-link">Recognition</a>
         <a href="journey.html" class="nav-link">Journey</a>
         <a href="forum.html" class="nav-link">Speaker Series</a>
         <a href="journal.html" class="nav-link">Journal</a>
@@ -311,17 +348,24 @@
            rel="noopener noreferrer">CV</a>
     </nav>
 
-    <main class="page-surface">
+    <main>
         <h1>Teaching</h1>
 
         <!-- Navigation within the Teaching page -->
         <nav class="section-navigation" aria-label="Teaching page sections">
             <a href="#teaching-experience" class="section-link">
-                Teaching Experience
+                <span class="section-number" aria-hidden="true">01</span>
+                <span>Teaching Experience</span>
+            </a>
+
+            <a href="#emerging-researchers" class="section-link">
+                <span class="section-number" aria-hidden="true">02</span>
+                <span>Students as Emerging Researchers</span>
             </a>
 
             <a href="#student-comments" class="section-link">
-                Student Comments
+                <span class="section-number" aria-hidden="true">03</span>
+                <span>Student Comments</span>
             </a>
         </nav>
 
@@ -330,7 +374,7 @@
              ========================================================= -->
 
         <section id="teaching-experience">
-            <h2>Teaching Experience</h2>
+            <h2><span class="section-number" aria-hidden="true">01</span>Teaching Experience</h2>
 
             <div class="teaching-item">
                 <h3>Instructor of Record</h3>
@@ -342,16 +386,6 @@
 
                     <span class="course-details">
                         Graduate course, University at Albany, SUNY, Spring 2027 (scheduled)
-                    </span>
-                </p>
-
-                <p>
-                    <span class="course-title">
-                        RPOS 360: Violent Political Conflict
-                    </span><br>
-
-                    <span class="course-details">
-                        Undergraduate course, University at Albany, SUNY, Spring 2027 (scheduled)
                     </span>
                 </p>
 
@@ -595,12 +629,109 @@
         </section>
 
         <!-- =========================================================
-             SECTION 2: STUDENT COMMENTS
+             SECTION 2: STUDENTS AS EMERGING RESEARCHERS
+             ========================================================= -->
+
+        <section id="emerging-researchers">
+            <h2><span class="section-number" aria-hidden="true">02</span>Students as Emerging Researchers</h2>
+            <p>
+                I believe that undergraduate students, even in introductory courses,
+                should be treated as emerging researchers rather than merely recipients
+                of established knowledge. My goal is to engage them in the process through
+                which social scientific knowledge is produced, challenged, and refined.
+            </p>
+
+            <h3>Scaffolding Independent Research</h3>
+            <p class="course-details">
+                RPOS 102: Comparative and International Politics &middot;
+                University at Albany, SUNY &middot; Fall 2026
+            </p>
+            <p>
+                To help undergraduate students develop the skills and confidence necessary
+                to conduct independent research, I use a scaffolded approach to research-based
+                learning. Students progressively develop their research questions, formulate
+                arguments, evaluate competing explanations, collect and analyze evidence,
+                and present their preliminary findings at an in-class research conference
+                before completing their final papers.
+            </p>
+            <p>
+                Each stage provides opportunities for formative feedback and revision while
+                encouraging greater intellectual independence. The research conference serves
+                as a space for scholarly dialogue, where students clarify their concepts,
+                reconsider their assumptions, and refine their arguments in response to feedback.
+            </p>
+
+            <div class="research-process" aria-label="Course research process">
+                <span>Research question</span> &rarr;
+                <span>Research checkpoints</span> &rarr;
+                <span>Research conference</span> &rarr;
+                <span>Revision and final paper</span>
+            </div>
+
+            <h3>Selected Research Conversations</h3>
+            <p class="evaluation-note">
+                Illustrative examples paraphrased from classroom discussions;
+                student names and grades are omitted.
+            </p>
+
+            <div class="research-examples">
+                <article class="research-example">
+                    <h4>Conceptual Precision</h4>
+                    <p class="example-topic">Military coups and institutional weakness</p>
+                    <p><strong>Research conversation:</strong> Does institutional weakness
+                        reflect poor institutional design or limited capacity to implement
+                        formally well-designed institutions?</p>
+                    <p>The discussion helped the student distinguish institutions on paper
+                        from institutions in practice.</p>
+                </article>
+
+                <article class="research-example">
+                    <h4>Causal Reasoning</h4>
+                    <p class="example-topic">American soft power and foreign public opinion</p>
+                    <p><strong>Research conversation:</strong> Does public opinion shape
+                        foreign policy, or might government preferences shape public opinion
+                        through elite cueing?</p>
+                    <p>The discussion introduced reverse causality as a challenge to
+                        interpreting an observed association.</p>
+                </article>
+
+                <article class="research-example">
+                    <h4>Learning from Unexpected Findings</h4>
+                    <p class="example-topic">Religion and political legitimacy</p>
+                    <p><strong>Research conversation:</strong> Could an aggregate index of
+                        state fragility conceal distinct relationships between religion and
+                        its individual components?</p>
+                    <p>We explored how measurement choices can obscure causal mechanisms
+                        and how unexpected findings can motivate new research questions.</p>
+                </article>
+
+                <article class="research-example">
+                    <h4>Developing Alternative Explanations</h4>
+                    <p class="example-topic">Social media and young voters</p>
+                    <p><strong>Research conversation:</strong> Might young people deliberately
+                        adopt political views different from those of their parents?</p>
+                    <p>In response, the student elaborated on the role of peer communities
+                        as an alternative source of political socialization.</p>
+                </article>
+            </div>
+
+            <h3>Beyond the Classroom</h3>
+            <p>
+                I seek to create opportunities for students to continue developing their
+                research beyond the course. Selected final papers may be considered for
+                further revision and publication in the
+                <a href="journal.html">Undergraduate Research Journal on the United States,
+                China, and the World Order</a>.
+            </p>
+        </section>
+
+        <!-- =========================================================
+             SECTION 3: STUDENT COMMENTS
              Replace the sample text and filenames below.
              ========================================================= -->
 
         <section id="student-comments">
-            <h2>Student Comments</h2>
+            <h2><span class="section-number" aria-hidden="true">03</span>Student Comments</h2>
 
             <p>
                 Selected anonymous student evaluations and handwritten feedback
