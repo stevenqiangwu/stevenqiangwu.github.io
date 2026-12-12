@@ -54,25 +54,26 @@
             color: #173e63;
         }
 
-        /* Main navigation bar */
+        /* Navigation bar styles */
         .navbar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-bottom: 25px;
-        }
-
-        .nav-link {
-            padding: 9px 13px;
-            text-decoration: none;
-            color: white;
             background-color: #333;
-            border-radius: 5px;
+            overflow: hidden;
+            display: flex;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            padding: 10px;
         }
 
-        .nav-link:hover {
+        .navbar a {
             color: white;
-            background-color: #555;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .navbar a:hover {
+            background-color: #575757;
+            color: white;
         }
 
         /* Prominent navigation for the three major Teaching sections */
@@ -279,10 +280,6 @@
                 padding: 25px 15px;
             }
 
-            .nav-link {
-                padding: 7px 10px;
-                font-size: 0.92rem;
-            }
         }
         /* Research conference: selected teaching examples */
         .research-examples {
@@ -354,16 +351,15 @@
 
     <!-- Main website navigation -->
     <nav class="navbar" aria-label="Main navigation">
-        <a href="index.html" class="nav-link">Home</a>
-        <a href="research.html" class="nav-link">Research</a>
-        <a href="teaching.html" class="nav-link">Teaching</a>
-        <a href="journey.html" class="nav-link">Journey</a>
-        <a href="forum.html" class="nav-link">Speaker Series</a>
-        <a href="journal.html" class="nav-link">Journal</a>
-        <a href="assets/cv/Qiang_Steven_Wu_CV.pdf"
-           class="nav-link"
-           target="_blank"
-           rel="noopener noreferrer">CV</a>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="recognition.html">Recognition</a>
+        <a href="journey.html">Journey</a>
+        <a href="forum.html">Speaker Series</a>
+        <a href="journal.html">Journal</a>
+        <a href="assets/cv/Qiang_Steven_Wu_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
     </nav>
 
     <main>
