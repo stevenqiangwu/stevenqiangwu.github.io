@@ -10,17 +10,41 @@
     <title>Teaching - Qiang (Steven) Wu</title>
 
     <style>
-        html {
-            scroll-behavior: smooth;
-        }
+        /* Full-page photograph background */
+        html { min-height: 100%; scroll-behavior: smooth; }
 
         body {
+            margin: 0;
+            min-height: 100vh;
+            color: #252525;
+            background-color: #77796b;
+            background-image: url("Independent_Thought.jpeg");
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        /* Light, slightly transparent reading surface keeps the long bio legible. */
+        .page-surface {
             font-family: Arial, sans-serif;
             line-height: 1.6;
             color: #333;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
+            max-width: 1120px;
+            margin: 32px auto 48px;
+            padding: 24px 36px 36px;
+            background: rgba(255, 255, 255, 0.90);
+            border: 1px solid rgba(255, 255, 255, 0.72);
+            border-radius: 12px;
+            box-shadow: 0 10px 36px rgba(0, 0, 0, 0.22);
+        }
+
+        @media (max-width: 760px) {
+            body { background-attachment: scroll; }
+            .page-surface {
+                margin: 12px;
+                padding: 18px;
+            }
         }
 
         h1 {
@@ -76,10 +100,10 @@
             color: white;
         }
 
-        /* Prominent navigation for the three major Teaching sections */
+        /* Navigation for the four major Teaching sections */
         .section-navigation {
             display: grid;
-            grid-template-columns: 1fr 1.45fr 1fr;
+            grid-template-columns: 1.15fr 1fr 1.35fr 1fr;
             gap: 12px;
             margin: 24px 0 38px;
         }
@@ -136,6 +160,10 @@
             margin-right: 10px;
             vertical-align: 0.15em;
             font-weight: normal;
+        }
+
+        @media (max-width: 950px) {
+            .section-navigation { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         }
 
         @media (max-width: 650px) {
@@ -275,12 +303,6 @@
             font-weight: normal;
         }
 
-        @media (max-width: 600px) {
-            body {
-                padding: 25px 15px;
-            }
-
-        }
         /* Research conference: selected teaching examples */
         .research-examples {
             display: grid;
@@ -362,33 +384,65 @@
         <a href="assets/cv/Qiang_Steven_Wu_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
     </nav>
 
-    <main>
+    <main class="page-surface">
         <h1>Teaching</h1>
 
         <!-- Navigation within the Teaching page -->
         <nav class="section-navigation" aria-label="Teaching page sections">
-            <a href="#teaching-experience" class="section-link">
+            <a href="#teaching-publications" class="section-link">
                 <span class="section-number" aria-hidden="true">01</span>
+                <span>Teaching Publications and Resources</span>
+            </a>
+
+            <a href="#teaching-experience" class="section-link">
+                <span class="section-number" aria-hidden="true">02</span>
                 <span>Teaching Experience</span>
             </a>
 
             <a href="#emerging-researchers" class="section-link">
-                <span class="section-number" aria-hidden="true">02</span>
+                <span class="section-number" aria-hidden="true">03</span>
                 <span>Students as Emerging Researchers</span>
             </a>
 
             <a href="#student-comments" class="section-link">
-                <span class="section-number" aria-hidden="true">03</span>
+                <span class="section-number" aria-hidden="true">04</span>
                 <span>Student Feedback</span>
             </a>
         </nav>
 
         <!-- =========================================================
-             SECTION 1: TEACHING EXPERIENCE
+             SECTION 1: TEACHING PUBLICATIONS AND RESOURCES
+             ========================================================= -->
+
+        <section id="teaching-publications">
+            <h2><span class="section-number" aria-hidden="true">01</span>Teaching Publications and Resources</h2>
+            <p>Two of my original teaching resources were published on <strong>APSA Educate</strong>,
+                the American Political Science Association's teaching resource platform, on December 14, 2026.
+                Both were developed for RPOS 102: Comparative and International Politics at the University at Albany, SUNY.</p>
+
+            <div class="research-examples">
+                <article class="research-example">
+                    <p class="example-topic">Course syllabus &middot; APSA Educate &middot; 2026</p>
+                    <h4><a href="https://educate.apsanet.org/resource/12-14-2026/comparative-and-international-politics-syllabus-teaching-politics-through-four-dimensions-of-power" target="_blank" rel="noopener noreferrer">Comparative and International Politics Syllabus: Teaching Politics through Four Dimensions of Power</a></h4>
+                    <p>A course design that organizes the study of comparative politics and international relations around four dimensions of power.</p>
+                    <a class="document-link" href="https://educate.apsanet.org/resource/12-14-2026/comparative-and-international-politics-syllabus-teaching-politics-through-four-dimensions-of-power" target="_blank" rel="noopener noreferrer">View on APSA Educate</a>
+                </article>
+
+                <article class="research-example">
+                    <p class="example-topic">Classroom simulation &middot; APSA Educate &middot; 2026</p>
+                    <h4><a href="https://educate.apsanet.org/resource/12-14-2026/the-strategic-competition-game-scg-a-student-led-simulation-framework-for-teaching-comparative-politics-and-international-relations" target="_blank" rel="noopener noreferrer">The Strategic Competition Game (SCG): A Student-Led Simulation Framework for Teaching Comparative Politics and International Relations</a></h4>
+                    <p>A student-led simulation framework designed to encourage active learning, teamwork, and critical reasoning through strategic competition.</p>
+                    <a class="document-link" href="https://educate.apsanet.org/resource/12-14-2026/the-strategic-competition-game-scg-a-student-led-simulation-framework-for-teaching-comparative-politics-and-international-relations" target="_blank" rel="noopener noreferrer">View on APSA Educate</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECTION 2: TEACHING EXPERIENCE
              ========================================================= -->
 
         <section id="teaching-experience">
-            <h2><span class="section-number" aria-hidden="true">01</span>Teaching Experience</h2>
+            <h2><span class="section-number" aria-hidden="true">02</span>Teaching Experience</h2>
 
             <div class="teaching-item">
                 <h3>Instructor of Record</h3>
@@ -400,6 +454,17 @@
 
                     <span class="course-details">
                         Graduate course, University at Albany, SUNY, Spring 2027 (scheduled)
+                    </span>
+                </p>
+
+                <p>
+                    <span class="course-title">
+                        RPOS 360: Violent Political Conflict
+                    </span><br>
+
+                    <span class="course-details">
+                        Upper-level undergraduate course, 40 students, University at Albany, SUNY,
+                        Spring 2027 (scheduled)
                     </span>
                 </p>
 
@@ -421,6 +486,8 @@
                        rel="noopener noreferrer">
                         View Syllabus
                     </a>
+                    <a href="https://educate.apsanet.org/resource/12-14-2026/comparative-and-international-politics-syllabus-teaching-politics-through-four-dimensions-of-power" class="document-link" target="_blank" rel="noopener noreferrer">APSA Educate Syllabus</a>
+                    <a href="https://educate.apsanet.org/resource/12-14-2026/the-strategic-competition-game-scg-a-student-led-simulation-framework-for-teaching-comparative-politics-and-international-relations" class="document-link" target="_blank" rel="noopener noreferrer">APSA Educate Simulation</a>
                 </p>
 
                 <p>
@@ -643,11 +710,11 @@
         </section>
 
         <!-- =========================================================
-             SECTION 2: STUDENTS AS EMERGING RESEARCHERS
+             SECTION 3: STUDENTS AS EMERGING RESEARCHERS
              ========================================================= -->
 
         <section id="emerging-researchers">
-            <h2><span class="section-number" aria-hidden="true">02</span>Students as Emerging Researchers</h2>
+            <h2><span class="section-number" aria-hidden="true">03</span>Students as Emerging Researchers</h2>
             <p>
                 I believe that undergraduate students, even in introductory courses,
                 should be treated as emerging researchers rather than merely recipients
@@ -758,11 +825,11 @@
         </section>
 
         <!-- =========================================================
-             SECTION 3: STUDENT FEEDBACK
+             SECTION 4: STUDENT FEEDBACK
              ========================================================= -->
 
         <section id="student-comments">
-            <h2><span class="section-number" aria-hidden="true">03</span>Student Feedback</h2>
+            <h2><span class="section-number" aria-hidden="true">04</span>Student Feedback</h2>
 
             <p>
                 This section presents selected student feedback from my teaching at the
