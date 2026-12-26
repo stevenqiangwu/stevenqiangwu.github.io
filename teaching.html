@@ -185,6 +185,40 @@
             color: #555;
         }
 
+        .course-offerings p { margin-bottom: 6px; }
+
+        .course-offerings table {
+            border-collapse: collapse;
+            max-width: 100%;
+            text-align: left;
+            margin-bottom: 20px;
+            line-height: 1.45;
+        }
+
+        .course-offerings th, .course-offerings td {
+            padding: 3px 0;
+            vertical-align: top;
+        }
+
+        .course-offerings thead {
+            color: #4b6378;
+            font-size: 0.88rem;
+            border-bottom: 1px solid #b9c6d0;
+        }
+
+        .course-offerings th:first-child {
+            white-space: nowrap;
+            padding-right: clamp(12px, 4vw, 36px);
+        }
+
+        .course-offerings tbody th { color: #24445f; }
+        .course-offerings td { overflow-wrap: anywhere; }
+        .semester-count { white-space: nowrap; color: #24445f; }
+
+        @media (max-width: 440px) {
+            .course-offerings table { font-size: 0.875rem; }
+        }
+
         /* Document buttons */
         .document-link {
             display: inline-block;
@@ -582,17 +616,22 @@
                     Teaching assistant for Quan Li.
                 </p>
 
-                <p>
-                    <span class="course-title">
-                        POLS 200: Foundations of Political Science
-                    </span><br>
-
-                    <span class="course-details">
-                        Undergraduate course, Texas A&amp;M University
-                    </span><br>
-
-                    Led two online discussion sections of 25 students each under the direction of José Antonio Cheibub in Spring 2021 and Michelle Taylor-Robinson in Fall 2020.
-                </p>
+                <div class="course-offerings">
+                    <p>
+                        <span class="course-title">POLS 200: Foundations of Political Science</span><br>
+                        <span class="course-details">Undergraduate course, Texas A&amp;M University &middot; <strong class="semester-count">2 semesters</strong></span><br>
+                        Led two online discussion sections per semester, with 25 students in each section.
+                    </p>
+                    <table aria-label="POLS 200 teaching assignments">
+                        <thead>
+                            <tr><th scope="col">Semester</th><th scope="col">Course instructor</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Spring 2021</th><td>José Antonio Cheibub</td></tr>
+                            <tr><th scope="row">Fall 2020</th><td>Michelle Taylor-Robinson</td></tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
 
             <div class="teaching-item">
@@ -622,13 +661,23 @@
 
                 <h4 class="role-heading">Lab Instructor</h4>
 
-                <p>
-                    <span class="course-title">
-                        POLS 209: Political Science Research Methods
-                    </span><br>
-
-                    Led laboratory sessions on R programming for two classes of approximately 25 students each, Texas A&amp;M University, under the direction of Ali Kagalwala in Spring 2024, Paul Kellstedt in Fall 2023, and Hyeran Jo in Fall 2021.
-                </p>
+                <div class="course-offerings">
+                    <p>
+                        <span class="course-title">POLS 209: Political Science Research Methods</span><br>
+                        <span class="course-details">Undergraduate course, Texas A&amp;M University &middot; <strong class="semester-count">3 semesters</strong></span><br>
+                        Led R programming labs for two sections per semester, with about 25 students in each section.
+                    </p>
+                    <table aria-label="POLS 209 teaching assignments">
+                        <thead>
+                            <tr><th scope="col">Semester</th><th scope="col">Course instructor</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Spring 2024</th><td>Ali Kagalwala</td></tr>
+                            <tr><th scope="row">Fall 2023</th><td>Paul Kellstedt</td></tr>
+                            <tr><th scope="row">Fall 2021</th><td>Hyeran Jo</td></tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
 
             <div class="teaching-item">
@@ -886,11 +935,35 @@
                     <p>
                         <span class="course-title">
                             POLS 209: Political Science Research Methods
-                        </span><br>
-                        <span class="course-details">Fall 2021</span>
+                        </span>
                     </p>
 
-                    <h5 class="feedback-source">Official Texas A&amp;M Course Evaluation</h5>
+                    <h5 class="feedback-source">Fall 2023 &middot; Official Texas A&amp;M Course Evaluations &middot; Sections 903 and 905</h5>
+
+                    <div class="evaluation-summary">
+                        <p>
+                            Eight of 39 students responded, four from each section.
+                            All eight agreed or strongly agreed that I fostered an
+                            effective learning environment, with a mean rating of
+                            4.50 out of 5 in each section. Six of the eight said
+                            my teaching methods contributed “a lot” to their learning.
+                        </p>
+                    </div>
+
+                    <a href="assets/teaching/studentcomments/pols-209-fall-2023-903.pdf"
+                       class="document-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View Section 903 Evaluation
+                    </a>
+                    <a href="assets/teaching/studentcomments/pols-209-fall-2023-905.pdf"
+                       class="document-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View Section 905 Evaluation
+                    </a>
+
+                    <h5 class="feedback-source">Fall 2021 &middot; Official Texas A&amp;M Course Evaluation &middot; Section 905</h5>
 
                     <blockquote class="student-comment">
                         <p>
@@ -918,7 +991,7 @@
                         View Official Course Evaluation
                     </a>
 
-                    <h5 class="feedback-source">Anonymous Handwritten Feedback from Lab Sections</h5>
+                    <h5 class="feedback-source">Fall 2021 &middot; Anonymous Handwritten Feedback from Lab Sections</h5>
 
                     <blockquote class="student-comment">
                         <p>
