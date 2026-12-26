@@ -259,6 +259,18 @@
             font-size: 1.05rem;
         }
 
+        .feedback-source {
+            margin: 16px 0 8px;
+            font-size: 1rem;
+            color: #24445f;
+        }
+
+        .document-link + .feedback-source {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #d9e1e8;
+        }
+
         .evaluation-summary {
             margin: 18px 0;
             padding: 18px 22px;
@@ -269,6 +281,33 @@
 
         .evaluation-summary p {
             margin: 0;
+        }
+
+        .evaluation-sections {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem), 1fr));
+            gap: 16px;
+            margin-top: 18px;
+        }
+
+        .evaluation-sections .evaluation-summary {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            margin: 0;
+        }
+
+        .evaluation-sections h6 {
+            font-size: 1rem;
+            margin: 0 0 6px;
+        }
+
+        .evaluation-sections p {
+            margin-bottom: 16px;
+        }
+
+        .evaluation-sections .document-link {
+            margin-top: auto;
         }
 
         /* Responsive gallery for thank-you notes */
@@ -704,11 +743,9 @@
             <h2><span class="section-number" aria-hidden="true">04</span>Student Feedback</h2>
 
             <p>
-                This section presents selected student feedback from my teaching at the
-                University at Albany and Texas A&amp;M University, distinguishing
-                university-administered course evaluations and instructor-administered
-                feedback. Links to source
-                materials are included for reference.
+                Each entry identifies the source of the feedback and links to the original document.
+                The anonymous survey at the University at Albany and the handwritten lab feedback
+                at Texas A&amp;M were collected separately from the universities&rsquo; official course evaluations.
             </p>
 
             <div class="comments-group">
@@ -721,7 +758,7 @@
                     <span class="course-details">Instructor of Record &middot; Fall 2026</span>
                 </p>
 
-                <h4>University Course Evaluation</h4>
+                <h4>Official University at Albany Course Evaluation</h4>
 
                 <div class="comments-course">
 
@@ -737,7 +774,7 @@
                        class="document-link"
                        target="_blank"
                        rel="noopener noreferrer">
-                        View Original Document
+                        View Official Course Evaluation
                     </a>
                 </div>
 
@@ -812,9 +849,7 @@
             <div class="comments-group">
                 <h3>Texas A&amp;M University</h3>
 
-                <h4>University Course Evaluations</h4>
-
-                <h5 class="role-heading">Instructor of Record</h5>
+                <h4 class="role-heading">Instructor of Record</h4>
 
                 <div class="comments-course">
                     <p>
@@ -823,6 +858,8 @@
                         </span><br>
                         <span class="course-details">Spring 2025</span>
                     </p>
+
+                    <h5 class="feedback-source">Official Texas A&amp;M Course Evaluation</h5>
 
                     <blockquote class="student-comment">
                         <p>“The lectures were always very interesting.”</p>
@@ -839,11 +876,11 @@
                        class="document-link"
                        target="_blank"
                        rel="noopener noreferrer">
-                        View Original Document
+                        View Official Course Evaluation
                     </a>
                 </div>
 
-                <h5 class="role-heading">Teaching Assistant</h5>
+                <h4 class="role-heading">Teaching Assistant</h4>
 
                 <div class="comments-course">
                     <p>
@@ -852,6 +889,8 @@
                         </span><br>
                         <span class="course-details">Fall 2021</span>
                     </p>
+
+                    <h5 class="feedback-source">Official Texas A&amp;M Course Evaluation</h5>
 
                     <blockquote class="student-comment">
                         <p>
@@ -872,17 +911,14 @@
                         </p>
                     </blockquote>
 
-
                     <a href="assets/teaching/studentcomments/student-evaluation-fall-21.pdf"
                        class="document-link"
                        target="_blank"
                        rel="noopener noreferrer">
-                        View Original Document
+                        View Official Course Evaluation
                     </a>
 
-                    <p class="evaluation-note" style="margin-top:22px;">
-                        Anonymous handwritten feedback from lab sections:
-                    </p>
+                    <h5 class="feedback-source">Anonymous Handwritten Feedback from Lab Sections</h5>
 
                     <blockquote class="student-comment">
                         <p>
@@ -913,48 +949,37 @@
                         <span class="course-title">
                             POLS 200: Foundations of Political Science
                         </span><br>
-                        <span class="course-details">Spring 2021, Section 905</span>
+                        <span class="course-details">Spring 2021</span>
                     </p>
 
-                    <div class="evaluation-summary">
-                        <p>
-                            All eight respondents rated my contribution to the
-                            learning environment positively: six “strongly agree”
-                            and two “agree.” Six of eight said my teaching contributed
-                            “a lot” to their learning.
-                        </p>
+                    <h5 class="feedback-source">Official Texas A&amp;M Course Evaluations</h5>
+
+                    <div class="evaluation-sections">
+                        <div class="evaluation-summary">
+                            <h6>Section 905</h6>
+                            <p>
+                                All eight respondents rated my contribution to the learning environment positively: six “strongly agree” and two “agree.” Six of eight said my teaching contributed “a lot” to their learning.
+                            </p>
+                            <a href="assets/teaching/studentcomments/student-evaluation-spring-21-905.pdf"
+                               class="document-link"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                View Section 905 Evaluation
+                            </a>
+                        </div>
+                        <div class="evaluation-summary">
+                            <h6>Section 908</h6>
+                            <p>
+                                All five respondents strongly agreed that I fostered an effective learning environment, and all five said my teaching methods contributed “a lot” to their learning.
+                            </p>
+                            <a href="assets/teaching/studentcomments/student-evaluation-spring-21-908.pdf"
+                               class="document-link"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                View Section 908 Evaluation
+                            </a>
+                        </div>
                     </div>
-
-                    <a href="assets/teaching/studentcomments/student-evaluation-spring-21-905.pdf"
-                       class="document-link"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View Original Document
-                    </a>
-                </div>
-
-                <div class="comments-course">
-                    <p>
-                        <span class="course-title">
-                            POLS 200: Foundations of Political Science
-                        </span><br>
-                        <span class="course-details">Spring 2021, Section 908</span>
-                    </p>
-
-                    <div class="evaluation-summary">
-                        <p>
-                            All five respondents strongly agreed that I fostered an
-                            effective learning environment, and all five said my
-                            teaching methods contributed “a lot” to their learning.
-                        </p>
-                    </div>
-
-                    <a href="assets/teaching/studentcomments/student-evaluation-spring-21-908.pdf"
-                       class="document-link"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View Original Document
-                    </a>
                 </div>
 
 
